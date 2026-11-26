@@ -19,7 +19,7 @@
 
 ---
 
-## 2. Architecture & RAG Pipeline
+## 2. Architecture & RAG Pipelines
 
 ```
 [ User PDF Upload ]
